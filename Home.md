@@ -11,6 +11,14 @@ Entrada:
 Salida:
  - Identifica cada producción y obtiene los tokens tanto del lado izquierdo como derecho de la flecha. También calcula los primeros de cada producción.
 
+Ejemplo.
+```
+  Tokenizer t = new Tokenizer("A -> aA | a");
+  
+  t.Productions; // Devuelve List<Production>
+  t.Productions[0].Beta; // Devuelve List<Token> con los valores de [Token(a), Token(A)]  
+```
+
 ### Cálculo de AFD
 Grafo para poder crear la tabla de análisis sintáctico.
 
