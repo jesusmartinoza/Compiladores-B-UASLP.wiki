@@ -43,6 +43,6 @@ Salida:
 ```
 List<State> states;
 
-print(states[0].nonTerminals["+"]["action"]); // Imprimirá s
-print(states[0].nonTerminals["+"]["state"]); // Imprimirá 2
+print(states[0].nonTerminals["+"].action); // Imprimirá s
+print(states[0].nonTerminals["+"].state); // Imprimirá 2
 ```
