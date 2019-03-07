@@ -30,6 +30,7 @@ Salida:
 
 ### Tabla de Análisis Sintáctico
 Detalles sobre el modelo en el [Issue 7](https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/7)
+
 Entrada:
  - AFD
 
