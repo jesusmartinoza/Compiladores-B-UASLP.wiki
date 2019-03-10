@@ -68,3 +68,5 @@ Entrada:
 Salida: 
  - Booleano para indicar si es correcta o no.
 
+### Diagrama General
+https://drive.google.com/open?id=1eOoOLFpoAQyruoF5P0EKCtGcQ09V60nT
