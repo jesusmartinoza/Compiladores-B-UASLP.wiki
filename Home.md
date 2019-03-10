@@ -19,7 +19,7 @@ Ejemplo.
   t.Productions[0].Left; // Devuelve List<Token> con los valores de [Token(a), Token(A)]  
 ```
 
-###Cálculo de Primeros
+### Cálculo de Primeros
 De forma iterativa se calculan los primeros terminales de cada producción.
 Entrada: 
  - Gramática y sus tokens.
