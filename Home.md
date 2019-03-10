@@ -20,7 +20,7 @@ Ejemplo.
 ```
 
 ### Cálculo de Primeros
-De forma iterativa se calculan los primeros terminales de cada producción [Issue 8].
+De forma iterativa se calculan los primeros terminales de cada producción [Issue 8]
 Entrada: 
  - Gramática y sus tokens.
 
