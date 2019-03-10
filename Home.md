@@ -29,7 +29,7 @@ Salida:
  - Una estructura que contiene los primeros.
 
 ### Cálculo de AFD
-Grafo para poder crear la tabla de análisis sintáctico. Detalles sobre el modelo en el [Issue](https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/3)
+Autómata para poder crear la tabla de análisis sintáctico. Detalles sobre el modelo en el [Issue](https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/3)
 
 Entrada:
  - Conjunto de producciones con sus elementos de primero ya calculados.
