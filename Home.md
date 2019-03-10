@@ -9,7 +9,7 @@ Entrada:
  - Gramática en texto plano.
 
 Salida:
- - Identifica cada producción y obtiene los tokens tanto del lado izquierdo como derecho de la flecha. También calcula los primeros de cada producción.
+ - Identifica cada producción y obtiene los tokens tanto del lado izquierdo como derecho de la flecha.
 
 Ejemplo.
 ```
@@ -18,6 +18,14 @@ Ejemplo.
   t.Productions; // Devuelve List<Production>
   t.Productions[0].Left; // Devuelve List<Token> con los valores de [Token(a), Token(A)]  
 ```
+
+###Cálculo de Primeros
+De forma iterativa se calculan los primeros terminales de cada producción.
+Entrada: 
+ - Gramática y sus tokens.
+
+Salida:
+ - Una estructura que contiene los primeros.
 
 ### Cálculo de AFD
 Grafo para poder crear la tabla de análisis sintáctico. Detalles sobre el modelo en el [Issue 3](https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/3)
