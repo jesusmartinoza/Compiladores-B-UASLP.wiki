@@ -21,6 +21,8 @@ Ejemplo.
 
 ### Cálculo de Primeros
 De forma iterativa se calculan los primeros terminales de cada producción [Issue 8]
+(https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/8)
+
 Entrada: 
  - Gramática y sus tokens.
 
