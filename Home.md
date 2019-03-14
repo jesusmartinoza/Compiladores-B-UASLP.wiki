@@ -28,6 +28,18 @@ Entrada:
 Salida:
  - Una estructura que contiene los primeros.
 
+Ejemplo: 
+```
+class Primeros
+{
+    public Token NT;
+    public Terminales = new List<Token>
+
+}
+List<Primeros> primeros= CalculaPrimeros(); // devuelve una lista de la clase Primeros con el calculo de primeros para cada No Terminal.
+
+```
+
 ### Cálculo de AFD
 Autómata para poder crear la tabla de análisis sintáctico. Detalles sobre el modelo en el [Issue](https://github.com/patriciomartinez/LR1-Compiladores-B-UASLP/issues/3)
 
