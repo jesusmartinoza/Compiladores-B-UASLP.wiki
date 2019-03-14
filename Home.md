@@ -32,11 +32,13 @@ Ejemplo:
 ```
 class Primeros
 {
-    public Token NT;
-    public Terminales = new List<Token>
+    public Token NT; // Token del que se calculan los primeros
+    public Terminales = new List<Token>() //Lista de tokens terminales 
 
 }
-List<Primeros> primeros= CalculaPrimeros(); // devuelve una lista de la clase Primeros con el calculo de primeros para cada No Terminal.
+
+//Ejemplo de llamada al calculo de primeros
+List<Primeros> primeros= Primeros.CalculaPrimeros(producciones); // devuelve una lista de la clase Primeros con el calculo de primeros para cada No Terminal.
 
 ```
 
