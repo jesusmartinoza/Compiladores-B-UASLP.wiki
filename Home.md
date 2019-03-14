@@ -28,17 +28,15 @@ Entrada:
 Salida:
  - Una estructura que contiene los primeros.
 
+Se planea tener una clase aparte de la cual otros usen sus servicios de manera estática
+
 Ejemplo: 
 ```
-class Primeros
-{
-    public Token NT; // Token del que se calculan los primeros
-    public Terminales = new List<Token>() //Lista de tokens terminales 
+// Inicializar el calculo de los primeros
+Primeros.Inicializar(producciones);
 
-}
-
-//Ejemplo de llamada al calculo de primeros
-List<Primeros> primeros= Primeros.CalculaPrimeros(producciones); // devuelve una lista de la clase Primeros con el calculo de primeros para cada No Terminal.
+// Regresa el conjunto primeros para un token NT dado
+Primeros.Get(token);
 
 ```
 
